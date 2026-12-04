@@ -11,6 +11,9 @@ export SAVEHIST=5000
 export HISTFILE=$HOME/.zsh_history
 setopt SHARE_HISTORY
 
+export EDITOR=micro
+export MICRO_TRUECOLOR=1
+
 # Aliases
 source $DOTFILES/.alias
 
